@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samtal med Susanna, 18 december</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#5f6368; --line:#e3e3e6; --accent:#0b5cad; --bg:#fafaf8; --card:#ffffff; --warn:#8a4b00; --warnbg:#fff6e5; --stop:#9b1c1c; --stopbg:#fdeeee; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width:1180px; margin:0 auto; padding:20px 16px 60px; }
+  h1 { font-size:1.45rem; line-height:1.25; margin:0 0 4px; }
+  .sub { color:var(--muted); font-size:.95rem; margin:0 0 14px; }
+  .phone { display:block; text-align:center; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:1.25rem; padding:14px; border-radius:12px; margin:0 0 6px; }
+  .phone2 { display:block; text-align:center; color:var(--accent); font-size:.95rem; margin:0 0 18px; }
+  .toggle { display:flex; gap:8px; margin:0 0 18px; position:sticky; top:0; background:var(--bg); padding:8px 0; z-index:5; }
+  .toggle button { flex:1; font:inherit; font-size:.95rem; padding:10px; border:1px solid var(--line); background:var(--card); border-radius:10px; color:var(--ink); }
+  .toggle button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); font-weight:600; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin:0 0 14px; }
+  h2 { font-size:1.05rem; margin:0 0 10px; color:var(--accent); }
+  .sv { font-weight:600; margin:0 0 6px; }
+  .en { color:var(--muted); font-style:italic; margin:0 0 12px; font-size:.95rem; }
+  .en:last-child { margin-bottom:0; }
+  .cue { font-size:.9rem; font-weight:700; text-transform:uppercase; letter-spacing:.03em; color:var(--muted); margin:14px 0 6px; }
+  .cue:first-child { margin-top:0; }
+  .theysay { border-left:3px solid #e6c98f; padding-left:10px; margin:14px 0 0; }
+  .theysay .q { font-size:.95rem; color:var(--warn); font-weight:600; margin:0 0 4px; }
+  .theysay .tip { font-size:.9rem; color:var(--muted); margin:4px 0 0; }
+  .brief { background:#eef4fb; border-color:#cfe0f3; }
+  .brief p, .brief li { font-size:.95rem; }
+  .stop { background:var(--stopbg); border-color:#f3c9c9; }
+  .stop h2 { color:var(--stop); }
+  .note { font-size:.95rem; color:var(--muted); margin:0 0 10px; }
+  ul { margin:0; padding-left:20px; }
+  li { margin:0 0 6px; }
+  body.hide-en .en { display:none; }
+  ul.bi li { margin-bottom:8px; }
+  ul.bi li .en { margin:2px 0 0; }
+  .grid { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:18px; align-items:start; }
+  .side { position:sticky; top:64px; max-height:calc(100vh - 76px); overflow:auto; }
+  .side section { background:var(--warnbg); border-color:#f0d9a8; margin:0; }
+  .side h2 { color:var(--warn); }
+  .side .theysay:first-of-type { margin-top:6px; }
+  @media (max-width:820px) {
+    .grid { grid-template-columns:1fr; }
+    .side { order:-1; top:58px; max-height:42vh; z-index:4; box-shadow:0 6px 12px rgba(0,0,0,.12); border-radius:14px; }
+  }
+  footer { color:var(--muted); font-size:.85rem; margin-top:20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Samtal med Susanna Magnusson</h1>
+  <p class="sub">Tjänstetandläkarna, fredag 18 december 2026. Call script after her written reply on Mina sidor, which advised signing the action plan. Ring before 15:30.</p>
+
+  <a class="phone" href="tel:+46854515980">Ring 08-54 51 59 80</a>
+  <p class="phone2">Be att få tala med Susanna Magnusson. <span class="en">Ask to speak to Susanna Magnusson.</span></p>
+
+  <div class="toggle">
+    <button id="both" aria-pressed="true">Svenska + English</button>
+    <button id="svonly" aria-pressed="false">Bara svenska</button>
+  </div>
+
+  <div class="grid">
+  <div class="main-col">
+
+  <section class="brief">
+    <h2>Före samtalet</h2>
+    <p style="margin:0 0 6px">Målet är bara ett: att få veta om Tjänstetandläkarna avråder från måndagens svar (följa kansliets råd, arbeta med förbehåll, ta ställning efter genomgången). Du ber inte Susanna om lov, och du diskuterar inte om klinikens kritik stämmer.</p>
+    <p class="en">The aim is one thing: to find out whether Tjänstetandläkarna advises against Monday's answer (follow the ST office's advice, work under reservation, decide after the review). She is not asking Susanna for permission, and she does not argue about whether the clinic's criticism is right.</p>
+    <ul class="bi">
+      <li><div>Lugn och kort. Tacka henne. Inga klagomål på kliniken, på Ann eller på Läkarförbundet.</div><div class="en">Calm and short. Thank her. No complaints about the clinic, about Ann or about Läkarförbundet.</div></li>
+      <li><div>Gå inte med på något nytt i telefon, till exempel att skriva på med förbehåll. Be att få det skriftligt och bestäm efteråt.</div><div class="en">Agree to nothing new on the phone, such as signing with a reservation. Ask for it in writing and decide afterwards.</div></li>
+      <li><div>Om Susanna godtar svaret, be om en rad skriftligt. Om hon fortfarande säger skriv på, be henne inte skriva det igen.</div><div class="en">If Susanna accepts the answer, ask for one line in writing. If she still says sign, do not ask her to write it again.</div></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>1. Öppning</h2>
+    <p class="en">Opening</p>
+    <p class="sv">Hej, det är Gabriela Dragos. Tack för ditt svar på Mina sidor i dag. Jag vill berätta vad jag tänker svara på måndag och höra om du avråder från det.</p>
+    <p class="en">Hello, this is Gabriela Dragos. Thank you for your answer on Mina sidor today. I want to tell you what I plan to answer on Monday and hear whether you advise against it.</p>
+  </section>
+
+  <section>
+    <h2>2. Mitt svar på måndag</h2>
+    <p class="en">My answer on Monday</p>
+    <p class="sv">Jag vägrar inte, och jag är inte emot en handlingsplan med stöd och uppföljning inom min ST. På måndag tänker jag svara att jag följer kansliets råd, gör mina arbetsuppgifter med förbehåll och tar ställning till planen efter genomgången.</p>
+    <p class="en">I am not refusing, and I am not against an action plan with support and follow-up within my ST. On Monday I plan to answer that I follow the office's advice, do my tasks under reservation and take a position on the plan after the review.</p>
+    <p class="sv">Jag ber också att ingen ändring görs i min tjänstgöring innan genomgången, och jag skriver att Tjänstetandläkarna företräder mig.</p>
+    <p class="en">I also ask that no change is made to my duties before the review, and I write that Tjänstetandläkarna represents me.</p>
+    <p class="note">She has not seen the draft. Say it in your own words like this; do not read the whole letter aloud.</p>
+  </section>
+
+  <section>
+    <h2>3. Varför: ST- och BT-kansliets råd</h2>
+    <p class="en">Why: the ST and BT office's advice</p>
+    <p class="sv">ST- och BT-kansliet, som har ansvar för ST i regionen, har skriftligt begärt att tidsfristen skjuts upp och rått mig att avvakta med att skriva på tills en gemensam genomgång har gjorts. Genomgången blir i januari.</p>
+    <p class="en">The ST and BT office, which is responsible for ST in the region, has asked in writing for the deadline to be postponed and advised me to wait before signing until a joint review has been done. The review will be in January.</p>
+    <p class="cue">Fråga</p>
+    <p class="sv">Avråder ni från det svaret?</p>
+    <p class="en">Do you advise against that answer?</p>
+    <p class="note">Then stop and listen. Answers to what she may say are in the column on the right. If she accepts, go to section 6.</p>
+  </section>
+
+  <section>
+    <h2>4. Bara om hon fortfarande säger skriv på</h2>
+    <p class="en">Only if she still says sign: why the plan is not support within the ST</p>
+    <p class="sv">Får jag förklara varför jag vill vänta?</p>
+    <p class="en">May I explain why I want to wait?</p>
+    <p class="sv">Verksamhetschefen skriver att min ST är pausad, att mina arbetsuppgifter motsvarar en assistenttandläkares, och att min ST inte kan återupptas om jag inte godkänner planen.</p>
+    <p class="en">The head of department writes that my ST is paused, that my tasks correspond to an assistant dentist's, and that my ST cannot resume if I do not approve the plan.</p>
+    <p class="sv">Planen kräver också ett års bastjänstgöring för läkare, fast jag har en ST som tandläkare.</p>
+    <p class="en">The plan also requires a year of basic training for doctors, although my ST is as a dentist.</p>
+    <p class="note">Facts from the documents only. Do not argue about whether the clinic's criticism is right.</p>
+  </section>
+
+  <section>
+    <h2>5. Om min tjänst ändras</h2>
+    <p class="en">If my post is changed</p>
+    <p class="sv">Om arbetsgivaren ändå ändrar min tjänst eller mina arbetsuppgifter, vem på Tjänstetandläkarna förhandlar då? Jag bad också om att en ombudsman eller jurist tittar på mitt ärende.</p>
+    <p class="en">If the employer changes my post or my tasks anyway, who at Tjänstetandläkarna negotiates then? I also asked for an ombudsman or lawyer to look at my case.</p>
+  </section>
+
+  <section>
+    <h2>6. Avslutning</h2>
+    <p class="en">Closing</p>
+    <p class="cue">Om hon godtar svaret</p>
+    <p class="sv">Tack. Jag skickar svaret till dig på Mina sidor i dag. Kan du bekräfta i ett kort meddelande att det går bra?</p>
+    <p class="en">If she accepts the answer: Thank you. I will send you the answer on Mina sidor today. Can you confirm in a short message that it is fine?</p>
+    <p class="cue">Om hon fortfarande säger att jag ska skriva på</p>
+    <p class="sv">Kansliet rekommenderar i sitt mejl att facket involveras. Vill du tala med Danijel O'Rourke på ST- och BT-kansliet innan jag svarar på måndag? Han kan förklara varför kansliet vill att vi väntar. Jag kan ge dig hans kontaktuppgifter.</p>
+    <p class="en">If she still says sign: The office recommends in its email that the union is involved. Would you talk to Danijel O'Rourke at the ST and BT office before I answer on Monday? He can explain why the office wants us to wait. I can give you his contact details.</p>
+    <p class="sv">Tack, jag förstår. Jag tänker igenom det.</p>
+    <p class="en">Thank you, I understand. I will think it over.</p>
+  </section>
+
+  <section>
+    <h2>Skriv ner direkt efter samtalet</h2>
+    <ul class="bi">
+      <li><div>Avråder hon från måndagens svar: ja, nej eller oklart? Hennes ord, så nära som möjligt.</div><div class="en">Does she advise against Monday's answer: yes, no, or unclear? Her words, as close as possible.</div></li>
+      <li><div>Föreslog hon att skriva på med förbehåll eller som "läst", och med vilken formulering?</div><div class="en">Did she suggest signing with a reservation or as "read", and with what wording?</div></li>
+      <li><div>Vem förhandlar om tjänsten ändras: ett namn, eller ingen?</div><div class="en">Who negotiates if the post is changed: a name, or nobody?</div></li>
+      <li><div>Ombudsman eller jurist: ja, nej eller senare?</div><div class="en">Ombudsman or lawyer: yes, no, or later?</div></li>
+      <li><div>Bekräftar hon något skriftligt?</div><div class="en">Will she confirm anything in writing?</div></li>
+      <li><div>Tiden för samtalet.</div><div class="en">The time of the call.</div></li>
+    </ul>
+    <p class="note" style="margin-top:10px">Then tell Radu, and Monday's letter is adjusted to match.</p>
+  </section>
+
+  <section class="stop">
+    <h2>Säg inte</h2>
+    <ul class="bi">
+      <li><div>Inget av det Danijel sa i telefon (att BT försvinner, Carin, att HR fick upp ögonen). Bara kansliets skriftliga mejl räknas.</div><div class="en">Anything Danijel said on the phone (BT will go, Carin, HR's eyes opened). Only the office's written email counts.</div></li>
+      <li><div>Inget om Anns sms eller Anns roll, och ingen kritik av Ann.</div><div class="en">Anything about Ann's texts or Ann's role, or any criticism of Ann.</div></li>
+      <li><div>Inget från inspelningar. Inga motiv. Inga värdeord om kliniken.</div><div class="en">Anything from recordings. Motives. Adjectives about the clinic.</div></li>
+      <li><div>Att du tänker vägra planen, eller att du kanske lämnar förbundet.</div><div class="en">That she will refuse the plan, or that she might leave the union.</div></li>
+      <li><div>Att din tjänst är en läkartjänst. Det är en tandläkartjänst: BT visar bara att planen inte är stöd inom ST.</div><div class="en">That her post is a doctor's post. It is a dentist post: BT only shows that the plan is not support within the ST.</div></li>
+      <li><div>Diskussion om huruvida klinikens kritik stämmer. Det hör till genomgången i januari.</div><div class="en">Arguments about whether the clinic's criticism is right. That belongs in the January review.</div></li>
+    </ul>
+  </section>
+
+  </div>
+
+  <aside class="side">
+  <section>
+    <h2>Om hon säger</h2>
+    <p class="en">If she says</p>
+
+    <div class="theysay">
+      <p class="q">"Arbetsgivaren har sett brister. Du bör skriva på."</p>
+      <p class="en">"The employer has seen shortcomings. You should sign."</p>
+      <p class="sv">Jag tar återkopplingen på allvar och vill gärna ha en plan med stöd. Men den här planen pausar min ST. Kansliet har bett att vi väntar på genomgången i januari. Det handlar om några veckor.</p>
+      <p class="en">I take the feedback seriously and would like a plan with support. But this plan pauses my ST. The office has asked that we wait for the review in January. It is a matter of a few weeks.</p>
+    </div>
+
+    <div class="theysay">
+      <p class="q">"Om du inte skriver på ser det ut som att du inte samarbetar."</p>
+      <p class="en">"If you don't sign, it looks as if you are not cooperating."</p>
+      <p class="sv">Jag vägrar inte. Jag gör mina arbetsuppgifter under tiden och tar ställning efter genomgången, så som kansliet har rått mig.</p>
+      <p class="en">I am not refusing. I do my tasks in the meantime and take a position after the review, as the office has advised me.</p>
+    </div>
+
+    <div class="theysay">
+      <p class="q">"Du kan skriva på med förbehåll, eller skriva att du har tagit del av den."</p>
+      <p class="en">"You can sign with a reservation, or write that you have read it."</p>
+      <p class="sv">Tack, det är ett förslag jag vill tänka på. Kan du skriva till mig hur du menar att jag ska formulera det?</p>
+      <p class="en">Thank you, that is a suggestion I want to think about. Can you write to me how you think I should word it?</p>
+      <p class="tip">Do not agree on the phone. Get the exact wording in writing; it is then weighed against Monday's letter.</p>
+    </div>
+
+    <div class="theysay">
+      <p class="q">"Det är arbetsgivaren som leder och fördelar arbetet."</p>
+      <p class="en">"It is the employer who directs and allocates the work."</p>
+      <p class="sv">Det förstår jag, och jag gör de uppgifter jag får. Det jag ber om är att en ändring av min tjänst förhandlas med förbundet innan den genomförs.</p>
+      <p class="en">I understand that, and I do the tasks I am given. What I ask is that a change to my post is negotiated with the union before it is carried out.</p>
+    </div>
+
+    <div class="theysay">
+      <p class="q">"Facket kan inte göra något åt utbildningen."</p>
+      <p class="en">"The union cannot do anything about the training."</p>
+      <p class="sv">Det håller jag med om. Utbildningen tar kansliet hand om. Min fråga gäller anställningen: verksamhetschefen skriver att förändringar av min tjänstgöring hanteras enligt arbetsrättsliga regler om jag inte godkänner planen.</p>
+      <p class="en">I agree. The office deals with the training. My question concerns my employment: the head of department writes that changes to my service will be handled under labour-law rules if I do not approve the plan.</p>
+    </div>
+
+    <div class="theysay">
+      <p class="q">"Kansliet kan inte bestämma över verksamhetschefen."</p>
+      <p class="en">"The office cannot overrule the head of department."</p>
+      <p class="sv">Det stämmer. Men kansliet har skriftligt bett om uppskov och en gemensam genomgång, och jag vill inte ta ställning innan den är gjord.</p>
+      <p class="en">That is right. But the office has asked in writing for a postponement and a joint review, and I do not want to take a position before it has been done.</p>
+    </div>
+
+    <div class="theysay">
+      <p class="q">"Prata med Ann."</p>
+      <p class="en">"Talk to Ann."</p>
+      <p class="sv">Ann bad mig vända mig till dig. Hon ger stöd men förhandlar inte, och därför frågar jag vem på förbundet som förhandlar om min tjänst ändras.</p>
+      <p class="en">Ann asked me to turn to you. She gives support but does not negotiate, which is why I ask who at the union negotiates if my post is changed.</p>
+    </div>
+
+    <div class="theysay">
+      <p class="q">"Det finns ingen jurist för det här just nu."</p>
+      <p class="en">"There is no lawyer for this right now."</p>
+      <p class="sv">Då ber jag att få veta vem jag ska vända mig till om arbetsgivaren ändrar min tjänst eller mina arbetsuppgifter efter den 21 december.</p>
+      <p class="en">Then I ask to know whom I should turn to if the employer changes my post or my tasks after 21 December.</p>
+    </div>
+
+    <div class="theysay">
+      <p class="q">"BT och läkarfrågor är inte vår sak."</p>
+      <p class="en">"BT and doctors' questions are not our business."</p>
+      <p class="sv">Jag nämner BT bara för att visa att planen inte är stöd inom min ST. Min fråga till er gäller min anställning som tandläkare ST.</p>
+      <p class="en">I only mention BT to show that the plan is not support within my ST. My question to you concerns my employment as an ST dentist.</p>
+    </div>
+
+    <div class="theysay">
+      <p class="q">"Vad skriver du till verksamhetschefen?"</p>
+      <p class="en">"What will you write to the head of department?"</p>
+      <p class="sv">Att jag följer kansliets råd och tar ställning till planen efter genomgången, att jag utför de arbetsuppgifter jag får med förbehåll, och att jag ber att ingen ändring görs i min tjänstgöring innan genomgången har gjorts.</p>
+      <p class="en">That I follow the office's advice and will take a position on the plan after the review, that I carry out the tasks I am given under reservation, and that I ask that no change is made to my service before the review has been done.</p>
+      <p class="tip">Do not say "and before my union has negotiated" here. That part depends on this call.</p>
+    </div>
+
+    <div class="theysay">
+      <p class="q">"Vi rekommenderar alltid att man skriver på."</p>
+      <p class="en">"We always recommend signing."</p>
+      <p class="sv">Jag förstår. Kansliet rekommenderar i sitt mejl att facket involveras. Vill du tala med Danijel O'Rourke på kansliet innan jag svarar på måndag? Jag kan ge dig hans kontaktuppgifter.</p>
+      <p class="en">I understand. The office recommends in its email that the union is involved. Would you talk to Danijel O'Rourke at the office before I answer on Monday? I can give you his contact details.</p>
+      <p class="sv">Tack för att du tog dig tid. Jag tänker igenom det.</p>
+      <p class="en">Thank you for taking the time. I will think it over.</p>
+      <p class="tip">End politely. Do not ask her to put her advice in writing again.</p>
+    </div>
+  </section>
+  </aside>
+  </div>
+
+  <footer>Made 18 December 2026, 14:50, for Gabriela's call with Tjänstetandläkarna. Oral content of the call is not quoted in writing to the clinic, HR or the office.</footer>
+</main>
+<script>
+  (function () {
+    var both = document.getElementById('both');
+    var sv = document.getElementById('svonly');
+    function set(hide) {
+      document.body.classList.toggle('hide-en', hide);
+      both.setAttribute('aria-pressed', hide ? 'false' : 'true');
+      sv.setAttribute('aria-pressed', hide ? 'true' : 'false');
+    }
+    both.addEventListener('click', function () { set(false); });
+    sv.addEventListener('click', function () { set(true); });
+  })();
+</script>
+</body>
+</html>
